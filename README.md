@@ -1,96 +1,31 @@
-# 🚀 Bias Free Job Board  Api
+# Classroom API
 
-A modern Node.js application built with TypeScript for improved type safety, maintainability, and scalability.
+Run `npm start` in this folder, then open <http://localhost:3000/todos>. You only need Node.js. Todo data resets when you restart the server.
 
-##  Features
+| Method | URL | JSON body | Success |
+| --- | --- | --- | --- |
+| GET | `/todos` | | 200, list of todos |
+| GET | `/todos/1` | | 200, one todo |
+| POST | `/todos` | `{"title":"Practice fetch"}` | 201, new todo |
+| PATCH | `/todos/1` | `{"done":true}` | 200, updated todo |
+| DELETE | `/todos/1` | | 204, empty response |
 
--  Built with TypeScript
--  Express.js server
--  RESTful API structure
--  Middleware support
--  Environment-based configuration
--  Pino logger for logging
--  Modular and scalable folder structure
+In the browser console on the API page or in your frontend code, try reading the list.
 
----
-
-##  Project Structure
-
-### 📁 Project Structure
-
-```text
-project-root/
-├── dist/                   # Compiled JavaScript output
-├── node_modules/           # Project dependencies
-├── prisma/                 # Prisma ORM schema
-│   └── schema.prisma
-├── src/                    # Application source code
-│   ├── configs/            # Environment and app configuration
-│   ├── features/           # Modular features (e.g. auth, users)
-│   │   └── authentication/ # Auth-related logic and controllers
-│   ├── lib/                # External utilities or shared services
-│   ├── middlewares/        # Express middlewares (auth, error, etc.)
-│   ├── utils/              # Helper functions and utilities
-│   ├── validations/        # Request/response validation schemas
-│   ├── appRoute.ts         # Route definitions
-│   ├── app.ts              # Express app configuration
-│   └── server.ts           # Application entry point
-├── .env                    # Local environment configuration
-├── .env.example            # Example environment configuration
-├── .gitignore              # Git ignored files
-├── package.json            # NPM project metadata and scripts
-├── package-lock.json       # Exact dependency versions
-├── tsconfig.json           # TypeScript configuration
-└── README.md               # Project documentation
+```js
+const response = await fetch('http://localhost:3000/todos')
+console.log(await response.json())
 ```
 
+Then add an item and fetch the list again.
 
+```js
+const created = await fetch('http://localhost:3000/todos', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ title: 'Practice fetch' }),
+})
+console.log(created.status, await created.json())
+```
 
-
-
-##  Setup
-
-### 1 Clone the repo
-
-git clone https://github.com/Bias-free-job-board/Api.git
-
-
-
-## Install Dependecies 
-npm install
-
-## Environment variables
-- Create a .env file in the root with your configuration. Example:
-    PORT=5000
-    NODE_ENV=development
-    DB_URI=mongodb://localhost:27017/mydb
-    JWT_SECRET=your_jwt_secret
-
-
- ## Run the app
-   ### Development
-     npm run dev
-
-   ### Production
-     npm run build
-    npm start
-
-## Technologies Used
-- Node.js
-
-- TypeScript
-
-- Express
-
-- Prisma (with MongoDB)
-
-
-
-## License
-
-
- ## Authors
-  Uche Ali And Darlington
-  [Visit my GitHub](https://github.com/solowiseCv)
-
-
+Try `GET /todos/999` to see a 404, or send an empty title to see a 400. Use `response.ok` to check for HTTP errors. A successful DELETE has an empty body, so skip `response.json()` for that response.

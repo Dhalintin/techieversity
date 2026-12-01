@@ -7,7 +7,6 @@ interface User {
   email: string;
   lastname: String;
   firstname: String;
-  fullname: String;
   password: String;
   userType: String;
 }
@@ -15,15 +14,11 @@ interface User {
 export class AuthController {
   static async register(req: Request, res: Response): Promise<void> {
     try {
-      const email: string = req.body.email;
-      const firstname: string = req.body.firstname;
-      const lastname: string = req.body.lastname;
-      const password: string = req.body.password;
-      const userType: string = req.body.userType;
+      const { email, firstname, lastname, password, userType } = req.body;
 
-      const existingUser = await AuthService.getUserByEmail(email);
+      const existingUserDetail = await AuthService.getUserByEmail(email);
 
-      if (existingUser) {
+      if (existingUserDetail) {
         res
           .status(500)
           .json({ success: false, message: "Email already in use!" });
@@ -31,12 +26,11 @@ export class AuthController {
       }
 
       const hashedPassword = await hashPassword(password);
-      const fullname = `${firstname} ${lastname}`;
+
       const userData: User = {
         email,
         lastname,
         firstname,
-        fullname,
         password: hashedPassword,
         userType,
       };

@@ -5,7 +5,7 @@ interface User {
   email: string;
   lastname: String;
   firstname: String;
-  fullname: String;
+  userType: String;
   password: String;
 }
 

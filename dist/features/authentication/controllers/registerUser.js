@@ -17,25 +17,21 @@ class AuthController {
     static register(req, res) {
         return __awaiter(this, void 0, void 0, function* () {
             try {
-                const email = req.body.email;
-                const firstname = req.body.firstname;
-                const lastname = req.body.lastname;
-                const password = req.body.password;
-                const existingUser = yield registerUser_1.AuthService.getUserByEmail(email);
-                if (existingUser) {
+                const { email, firstname, lastname, password, userType } = req.body;
+                const existingUserDetail = yield registerUser_1.AuthService.getUserByEmail(email);
+                if (existingUserDetail) {
                     res
                         .status(500)
                         .json({ success: false, message: "Email already in use!" });
                     return;
                 }
                 const hashedPassword = yield (0, hash_1.hashPassword)(password);
-                const fullname = `${firstname} ${lastname}`;
                 const userData = {
                     email,
                     lastname,
                     firstname,
-                    fullname,
                     password: hashedPassword,
+                    userType,
                 };
                 const user = yield registerUser_1.AuthService.registerUser(userData);
                 const token = jwt_1.tokenService.generateToken(user.id);
