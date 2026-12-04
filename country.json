@@ -1,0 +1,237 @@
+[
+  {
+    "name": "Nigeria",
+    "capital": "Abuja",
+    "continent": "Africa"
+  },
+  {
+    "name": "Ghana",
+    "capital": "Accra",
+    "continent": "Africa"
+  },
+  {
+    "name": "Kenya",
+    "capital": "Nairobi",
+    "continent": "Africa"
+  },
+  {
+    "name": "South Africa",
+    "capital": "Pretoria",
+    "continent": "Africa"
+  },
+  {
+    "name": "Egypt",
+    "capital": "Cairo",
+    "continent": "Africa"
+  },
+  {
+    "name": "Morocco",
+    "capital": "Rabat",
+    "continent": "Africa"
+  },
+  {
+    "name": "Senegal",
+    "capital": "Dakar",
+    "continent": "Africa"
+  },
+  {
+    "name": "Ethiopia",
+    "capital": "Addis Ababa",
+    "continent": "Africa"
+  },
+  {
+    "name": "Uganda",
+    "capital": "Kampala",
+    "continent": "Africa"
+  },
+  {
+    "name": "Rwanda",
+    "capital": "Kigali",
+    "continent": "Africa"
+  },
+  {
+    "name": "Algeria",
+    "capital": "Algiers",
+    "continent": "Africa"
+  },
+  {
+    "name": "Cameroon",
+    "capital": "Yaoundé",
+    "continent": "Africa"
+  },
+  {
+    "name": "Angola",
+    "capital": "Luanda",
+    "continent": "Africa"
+  },
+  {
+    "name": "United Kingdom",
+    "capital": "London",
+    "continent": "Europe"
+  },
+  {
+    "name": "France",
+    "capital": "Paris",
+    "continent": "Europe"
+  },
+  {
+    "name": "Germany",
+    "capital": "Berlin",
+    "continent": "Europe"
+  },
+  {
+    "name": "Italy",
+    "capital": "Rome",
+    "continent": "Europe"
+  },
+  {
+    "name": "Spain",
+    "capital": "Madrid",
+    "continent": "Europe"
+  },
+  {
+    "name": "Portugal",
+    "capital": "Lisbon",
+    "continent": "Europe"
+  },
+  {
+    "name": "Ireland",
+    "capital": "Dublin",
+    "continent": "Europe"
+  },
+  {
+    "name": "Norway",
+    "capital": "Oslo",
+    "continent": "Europe"
+  },
+  {
+    "name": "Sweden",
+    "capital": "Stockholm",
+    "continent": "Europe"
+  },
+  {
+    "name": "Poland",
+    "capital": "Warsaw",
+    "continent": "Europe"
+  },
+  {
+    "name": "United States",
+    "capital": "Washington, D.C.",
+    "continent": "North America"
+  },
+  {
+    "name": "Canada",
+    "capital": "Ottawa",
+    "continent": "North America"
+  },
+  {
+    "name": "Mexico",
+    "capital": "Mexico City",
+    "continent": "North America"
+  },
+  {
+    "name": "Jamaica",
+    "capital": "Kingston",
+    "continent": "North America"
+  },
+  {
+    "name": "Cuba",
+    "capital": "Havana",
+    "continent": "North America"
+  },
+  {
+    "name": "Brazil",
+    "capital": "Brasília",
+    "continent": "South America"
+  },
+  {
+    "name": "Argentina",
+    "capital": "Buenos Aires",
+    "continent": "South America"
+  },
+  {
+    "name": "Chile",
+    "capital": "Santiago",
+    "continent": "South America"
+  },
+  {
+    "name": "Colombia",
+    "capital": "Bogotá",
+    "continent": "South America"
+  },
+  {
+    "name": "Peru",
+    "capital": "Lima",
+    "continent": "South America"
+  },
+  {
+    "name": "China",
+    "capital": "Beijing",
+    "continent": "Asia"
+  },
+  {
+    "name": "India",
+    "capital": "New Delhi",
+    "continent": "Asia"
+  },
+  {
+    "name": "Japan",
+    "capital": "Tokyo",
+    "continent": "Asia"
+  },
+  {
+    "name": "South Korea",
+    "capital": "Seoul",
+    "continent": "Asia"
+  },
+  {
+    "name": "Pakistan",
+    "capital": "Islamabad",
+    "continent": "Asia"
+  },
+  {
+    "name": "Bangladesh",
+    "capital": "Dhaka",
+    "continent": "Asia"
+  },
+  {
+    "name": "United Arab Emirates",
+    "capital": "Abu Dhabi",
+    "continent": "Asia"
+  },
+  {
+    "name": "Saudi Arabia",
+    "capital": "Riyadh",
+    "continent": "Asia"
+  },
+  {
+    "name": "Thailand",
+    "capital": "Bangkok",
+    "continent": "Asia"
+  },
+  {
+    "name": "Vietnam",
+    "capital": "Hanoi",
+    "continent": "Asia"
+  },
+  {
+    "name": "Philippines",
+    "capital": "Manila",
+    "continent": "Asia"
+  },
+  {
+    "name": "Australia",
+    "capital": "Canberra",
+    "continent": "Oceania"
+  },
+  {
+    "name": "New Zealand",
+    "capital": "Wellington",
+    "continent": "Oceania"
+  },
+  {
+    "name": "Fiji",
+    "capital": "Suva",
+    "continent": "Oceania"
+  }
+]

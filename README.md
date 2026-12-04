@@ -51,3 +51,17 @@ console.log(removed.status) // 204
 ```
 
 Try `GET /todos/999` for a 404 or send an empty title for a 400. Use `response.ok` to check for HTTP errors. A successful DELETE has an empty body, so skip `response.json()` for that response.
+
+## Countries
+
+The sample data in `country.json` provides three fields per country: name, capital, and continent.
+
+- `GET /countries` lists all sample countries.
+- `GET /countries?name=nig` finds Nigeria. Search matches part of the name and ignores case.
+- A search with no matches returns an empty array.
+
+```js
+const name = 'nigeria'
+const response = await fetch('http://localhost:3000/countries?name=' + encodeURIComponent(name))
+console.log(await response.json())
+```
