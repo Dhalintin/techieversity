@@ -1,6 +1,6 @@
 # Classroom API
 
-Run `npm start`, then open <http://localhost:3000/todos>. You only need Node.js. The first request creates `todos.json` with two sample items. Changes survive server restarts.
+Run `npm start`, then open <http://localhost:4001/todos>. You only need Node.js. Todos are stored in `features/todos/todos.json`. Changes survive server restarts.
 
 | Method | URL | JSON body | Success |
 | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ Run `npm start`, then open <http://localhost:3000/todos>. You only need Node.js.
 Paste this into the browser console on the API page or your local frontend. PUT sends both editable fields. PATCH sends only the fields you want to change.
 
 ```js
-const url = 'http://localhost:3000/todos'
+const url = 'http://localhost:4001/todos'
 const headers = { 'Content-Type': 'application/json' }
 
 const list = await fetch(url)
@@ -54,7 +54,7 @@ Try `GET /todos/999` for a 404 or send an empty title for a 400. Use `response.o
 
 ## Countries
 
-The sample data in `country.json` provides three fields per country: name, capital, and continent.
+The sample data in `features/countries/country.json` provides three fields per country: name, capital, and continent.
 
 - `GET /countries` lists all sample countries.
 - `GET /countries?name=nig` finds Nigeria. Search matches part of the name and ignores case.
@@ -62,6 +62,17 @@ The sample data in `country.json` provides three fields per country: name, capit
 
 ```js
 const name = 'nigeria'
-const response = await fetch('http://localhost:3000/countries?name=' + encodeURIComponent(name))
+const response = await fetch('http://localhost:4001/countries?name=' + encodeURIComponent(name))
 console.log(await response.json())
 ```
+
+## Students
+
+- `GET /students` lists students.
+- `GET /students?name=ada` searches for part of a student's full name, ignoring case.
+
+## Project files
+
+- `server.js` starts the server and directs requests to each feature.
+- `http.js` contains shared JSON request and response helpers.
+- `features/countries/`, `features/students/`, and `features/todos/` each contain their own route code and JSON data.
