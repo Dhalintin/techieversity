@@ -44,6 +44,7 @@ const server = http.createServer((request, response) => {
 });
 
 const port = process.env.PORT || 4001;
-server.listen(Number(port), "127.0.0.1", () => {
-  console.log(`API ready at http://localhost:${server.address().port}`);
+server.listen(Number(port), "0.0.0.0", () => {
+  const { address, port } = server.address();
+  console.log(`API listening on ${address}:${port}`);
 });
